@@ -167,6 +167,26 @@ box-shadow:0 10px 22px rgba(185,143,62,.5)}
 .plan li.off{color:#b7a79c}
 .plan li.off::before{content:"—";color:#cfc0b4}
 
+
+/* preview + bonus */
+.preview-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px}
+@media(max-width:560px){.preview-grid{grid-template-columns:1fr 1fr}.preview-grid figure:last-child{grid-column:1/-1;max-width:52%;margin:0 auto}}
+.preview-grid figure{background:#fff;border:1px solid var(--cream);border-radius:18px;padding:8px;box-shadow:var(--shadow)}
+.preview-grid img{width:100%;display:block;border-radius:12px;border:1px solid #f0e2c8}
+.preview-grid figcaption{font-size:13px;font-weight:700;color:var(--maroon);text-align:center;padding:9px 2px 4px;line-height:1.4}
+.preview-grid figcaption span{display:block;font-weight:500;color:var(--muted);font-size:12.5px}
+.bonus{border:2px dashed var(--gold);background:linear-gradient(180deg,#fffdf4,#fdf4e0)}
+.bonus ul{list-style:none;margin-top:8px}
+.bonus li{padding:8px 0 8px 30px;position:relative;font-size:15px;color:#57463f;border-bottom:1px solid #f0e2c8}
+.bonus li:last-child{border-bottom:none}
+.bonus li::before{content:"★";position:absolute;left:4px;color:var(--gold);font-size:16px}
+.bonus li b{color:var(--maroon)}
+.math{text-align:center;font-size:16px}
+.math .row{display:flex;justify-content:space-between;padding:9px 4px;border-bottom:1px solid #f0e2c8;color:#57463f}
+.math .row.total{font-weight:800;color:var(--maroon);border-bottom:2px solid var(--gold)}
+.math .row.pay{font-size:19px;font-weight:900;color:var(--maroon);border-bottom:none}
+.math .free{color:var(--sage);font-weight:800}
+
 /* FAQ */
 details{background:linear-gradient(180deg,#fff,var(--paper));border:1px solid var(--cream);border-radius:18px;
 padding:4px 20px;margin-bottom:11px;box-shadow:var(--shadow);transition:box-shadow .22s ease}
@@ -219,7 +239,7 @@ box-shadow:0 -14px 36px rgba(34,6,10,.4)}
   <div class="inner">
     <div class="logo-ring"><img src="img/logo.webp" alt="Logo Keluarga Qurani Reski"></div>
     <div class="brand">KELUARGA QURANI RESKI</div>
-    <div><span class="badge"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M20 13.5A8.5 8.5 0 1 1 10.5 4a7 7 0 0 0 9.5 9.5z"/></svg>47 HARI LAGI RAMADHAN</span></div>
+    <div><span class="badge"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M20 13.5A8.5 8.5 0 1 1 10.5 4a7 7 0 0 0 9.5 9.5z"/></svg>46 HARI LAGI RAMADHAN</span></div>
     <h1>Anak Susah Hafal Al-Qur'an? <span class="hl gold-text">Mulai 5 Menit Saja</span> dari Rumah</h1>
     <div class="orn"><span class="dia"></span><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20 13.5A8.5 8.5 0 1 1 10.5 4a7 7 0 0 0 9.5 9.5z"/></svg><span class="dia"></span></div>
     <p class="sub">Mulai kebiasaan kecilnya sekarang, supaya saat Ramadhan anak sudah terbiasa — tanpa bentakan, tanpa target yang membebani. Untuk anak semua usia, dibuat untuk orang tua yang sibuk.</p>
@@ -295,6 +315,42 @@ box-shadow:0 -14px 36px rgba(34,6,10,.4)}
     <div class="frame-img"><img src="img/03-isi-paket.jpg" alt="Isi Paket Lengkap Keluarga Qurani Reski"></div>
   </section>
 
+
+  <section class="reveal">
+    <div class="kicker">Lihat Dulu Isinya</div>
+    <h2>Contoh Halaman Aslinya</h2>
+    <p class="lead">Ini halaman sungguhan dari ebook dan tracker-nya — bukan gambar contoh. Begini tampilan yang Ayah Bunda terima.</p>
+    <div class="preview-grid">
+      <figure><img src="img/preview-daftar-isi.jpg" alt="Daftar isi ebook Parenting Keluarga Islami, 12 bab" loading="lazy"><figcaption>Daftar Isi 12 Bab<span>Dari niat sampai menyambut Ramadhan</span></figcaption></figure>
+      <figure><img src="img/preview-jadwal-5-menit.jpg" alt="Bab 7 Jadwal Harian 5, 15, dan 30 Menit" loading="lazy"><figcaption>Jadwal 5 / 15 / 30 Menit<span>Tabel siap pakai sesuai usia anak</span></figcaption></figure>
+      <figure><img src="img/preview-tracker.jpg" alt="Printable Tracker Hafalan 30 Juz" loading="lazy"><figcaption>Tracker 30 Juz<span>Tinggal cetak, tempel, warnai</span></figcaption></figure>
+    </div>
+  </section>
+
+  <section class="reveal">
+    <div class="kicker">Bonus di Dalam Paket</div>
+    <h2>Yang Ayah Bunda Terima</h2>
+    <div class="card bonus">
+      <ul>
+        <li><b>Ebook 42 halaman</b> — 12 bab: tahapan usia, roadmap 30 juz bertahap, metode talqin &amp; murajaah, jadwal harian, menghadapi anak bosan/menolak.</li>
+        <li><b>BONUS Tracker Hafalan printable</b> (nilai Rp19.000) — tracker 30 juz, murajaah 4 minggu, jadwal harian, bintang reward anak.</li>
+        <li><b>BONUS Checklist 30 Hari Ramadhan</b> (nilai Rp15.000) — satu tugas kecil keluarga per hari.</li>
+        <li><b>Contoh dialog orang tua–anak</b> di lampiran ebook — kata-kata lembut yang bisa langsung ditiru saat anak lupa atau menolak.</li>
+        <li><b>Lembar refleksi orang tua</b> — mengevaluasi pendampingan tiap pekan, bukan hanya target anak.</li>
+      </ul>
+    </div>
+    <div class="card math">
+      <h3>Kenapa Rp49.000 Itu Murah?</h3>
+      <div class="row"><span>Ebook Parenting Keluarga Islami</span><span>Rp49.000</span></div>
+      <div class="row"><span>Tracker Hafalan printable</span><span>Rp19.000</span></div>
+      <div class="row"><span>Checklist 30 Hari Ramadhan</span><span>Rp15.000</span></div>
+      <div class="row total"><span>Beli satuan, totalnya</span><span>Rp83.000</span></div>
+      <div class="row pay"><span>Paket Lengkap, cukup</span><span>Rp49.000</span></div>
+      <p class="small">Tracker + checklist senilai <b>Rp34.000 jadi gratis</b> — harganya sama dengan ebook saja. Sekali bayar, file milik Ayah Bunda selamanya, bisa dicetak ulang untuk anak berikutnya. Lebih murah dari sekali jajan keluarga, manfaatnya menemani bertahun-tahun.</p>
+      <a class="btn" href="https://lynk.id/keluargaquranireski/99k4rm34kz5m">Ambil Paket Lengkap — Rp49.000</a>
+    </div>
+  </section>
+
   <section class="reveal">
     <div class="kicker">Kenapa Cara Ini Terasa Ringan</div>
     <h2>Manfaat untuk Keluarga</h2>
@@ -348,13 +404,16 @@ box-shadow:0 -14px 36px rgba(34,6,10,.4)}
     <details><summary>Formatnya apa dan bagaimana menerima filenya?</summary><p>PDF, bisa dibaca di HP, tracker-nya bisa dicetak. File dikirim otomatis oleh Lynk.id setelah pembayaran berhasil. Bila file tidak bisa dibuka, dibantu sampai bisa.</p></details>
     <details><summary>Perlu guru juga?</summary><p>Perlu, untuk tajwid dan setoran. Paket ini panduan pendampingan di rumah, bukan pengganti guru.</p></details>
     <details><summary>Ada janji anak pasti hafal 30 juz?</summary><p>Tidak ada janji seperti itu. Hasil tiap anak berbeda. Yang dijanjikan: orang tua punya cara yang jelas, lembut, dan konsisten untuk mendampingi.</p></details>
+    <details><summary>Rp49.000 terasa mahal untuk ebook?</summary><p>Paket ini bukan ebook saja: ada tracker dan checklist senilai Rp34.000 yang jadi gratis, total nilai satuan Rp83.000. Sekali bayar, tanpa langganan, file bisa dicetak ulang. Bila masih ragu, chat dulu lewat Halaman Facebook di bawah — tidak wajib beli.</p></details>
+    <details><summary>Anak saya belum bisa membaca Al-Qur'an.</summary><p>Tidak masalah. Metode talqin memang untuk anak yang belum bisa membaca: orang tua membacakan, anak menirukan. Tahapan usia 3–6 tahun dibahas khusus di ebook.</p></details>
+    <details><summary>Saya tidak pandai mengaji, bagaimana?</summary><p>Ebook ini memandu cara mendampingi, dan tetap menganjurkan guru untuk tajwid dan setoran. Orang tua cukup menemani, mengulang bersama, dan mendoakan — itu peran yang tidak bisa digantikan guru.</p></details>
     <p class="small" style="margin-top:16px">Masih ragu atau mau tanya dulu sebelum beli? <a href="https://www.facebook.com/KeluargaQuraniReski" style="color:var(--maroon);font-weight:800">Chat lewat Halaman Facebook Keluarga Qurani Reski</a> — dibalas secepatnya, tanpa wajib beli.</p>
   </section>
 
   <section class="closing reveal">
     <div class="orn"><span class="dia"></span><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M20 13.5A8.5 8.5 0 1 1 10.5 4a7 7 0 0 0 9.5 9.5z"/></svg><span class="dia"></span></div>
     <h2>Mulai Hari Ini</h2>
-    <p>Ramadhan tinggal 47 hari lagi (perkiraan 1 Ramadhan 8 Februari 2027, menunggu sidang isbat). Lima menit hari ini lebih berarti daripada menunggu waktu yang sempurna.</p>
+    <p>Ramadhan tinggal 46 hari lagi (perkiraan 1 Ramadhan 8 Februari 2027, menunggu sidang isbat). Lima menit hari ini lebih berarti daripada menunggu waktu yang sempurna.</p>
     <a class="btn gold" href="https://lynk.id/keluargaquranireski/99k4rm34kz5m">Mulai 5 Menit Hari Ini — Rp49.000</a>
     <p class="small" style="color:#d9c8a6">Sekali bayar · PDF terkirim otomatis setelah pembayaran</p>
   </section>
